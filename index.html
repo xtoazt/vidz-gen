@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vidalgo - AI Video Creation for Social Media</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <div class="logo">
+                    <h2>Vidalgo</h2>
+                </div>
+                <div class="nav-links">
+                    <a href="#features">Features</a>
+                    <a href="#pricing">Pricing</a>
+                    <a href="#about">About</a>
+                    <button class="btn-primary">Get Started</button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Create Viral Videos with AI</h1>
+                    <p class="hero-subtitle">Transform your ideas into engaging vertical videos for TikTok, YouTube Shorts, and Instagram Reels in seconds.</p>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="60800">0</span>
+                            <span class="stat-label">Videos Created</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="200000">0</span>
+                            <span class="stat-label">Creators</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="4.9">0</span>
+                            <span class="stat-label">Rating</span>
+                        </div>
+                    </div>
+                    <div class="hero-actions">
+                        <button class="btn-primary btn-large" id="generate-video-btn">Generate Video</button>
+                        <button class="btn-secondary">Watch Demo</button>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="video-preview">
+                        <div class="phone-mockup">
+                            <div class="video-placeholder"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="features">
+            <div class="container">
+                <h2>Powerful Features</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">🎬</div>
+                        <h3>One-Click Generation</h3>
+                        <p>Create professional videos instantly with AI-powered automation</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">📱</div>
+                        <h3>Vertical Video Optimized</h3>
+                        <p>Perfect for TikTok, Instagram Reels, and YouTube Shorts</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">⚡</div>
+                        <h3>Lightning Fast</h3>
+                        <p>Generate videos in seconds, not hours</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🎨</div>
+                        <h3>Custom Templates</h3>
+                        <p>Choose from hundreds of professional templates</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🤖</div>
+                        <h3>AI-Powered</h3>
+                        <p>Advanced AI understands your content and creates engaging videos</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🌍</div>
+                        <h3>Multi-Language</h3>
+                        <p>Support for multiple languages and localization</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="video-generator">
+            <div class="container">
+                <h2>Generate Your Video</h2>
+                <div class="generator-form">
+                    <div class="input-group">
+                        <label for="video-topic">Video Topic</label>
+                        <input type="text" id="video-topic" placeholder="Enter your video topic or idea...">
+                    </div>
+                    <div class="input-group">
+                        <label for="video-style">Style</label>
+                        <select id="video-style">
+                            <option value="trendy">Trendy</option>
+                            <option value="professional">Professional</option>
+                            <option value="casual">Casual</option>
+                            <option value="educational">Educational</option>
+                        </select>
+                    </div>
+                    <div class="input-group">
+                        <label for="video-duration">Duration</label>
+                        <select id="video-duration">
+                            <option value="15">15 seconds</option>
+                            <option value="30">30 seconds</option>
+                            <option value="60">60 seconds</option>
+                        </select>
+                    </div>
+                    <button class="btn-primary btn-large" id="create-video-btn">Create Video</button>
+                </div>
+                <div class="video-result" id="video-result" style="display: none;">
+                    <h3>Your Video is Ready!</h3>
+                    <div class="video-output">
+                        <div class="loading-spinner" id="loading-spinner">
+                            <div class="spinner"></div>
+                            <p>Creating your video...</p>
+                        </div>
+                        <div class="video-content" id="video-content" style="display: none;">
+                            <p id="generated-script"></p>
+                            <div class="video-actions">
+                                <button class="btn-secondary">Download</button>
+                                <button class="btn-secondary">Share</button>
+                                <button class="btn-primary">Generate Another</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="benefits">
+            <div class="container">
+                <h2>Why Choose Vidalgo?</h2>
+                <div class="benefits-grid">
+                    <div class="benefit-item">
+                        <h3>Save Time</h3>
+                        <p>Create videos 10x faster than traditional methods</p>
+                    </div>
+                    <div class="benefit-item">
+                        <h3>Increase Engagement</h3>
+                        <p>AI-optimized content for maximum social media engagement</p>
+                    </div>
+                    <div class="benefit-item">
+                        <h3>Professional Quality</h3>
+                        <p>Studio-quality videos without expensive equipment</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>Vidalgo</h3>
+                    <p>AI-powered video creation for the modern creator</p>
+                </div>
+                <div class="footer-links">
+                    <div class="link-group">
+                        <h4>Product</h4>
+                        <a href="#features">Features</a>
+                        <a href="#pricing">Pricing</a>
+                        <a href="#templates">Templates</a>
+                    </div>
+                    <div class="link-group">
+                        <h4>Support</h4>
+                        <a href="#help">Help Center</a>
+                        <a href="#contact">Contact</a>
+                        <a href="#tutorials">Tutorials</a>
+                    </div>
+                    <div class="link-group">
+                        <h4>Company</h4>
+                        <a href="#about">About</a>
+                        <a href="#careers">Careers</a>
+                        <a href="#privacy">Privacy</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

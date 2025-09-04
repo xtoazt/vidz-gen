@@ -1,61 +1,50 @@
-import { Brain, Globe, Music, Image as ImageIcon, Zap, Target } from 'lucide-react';
-
 const features = [
   {
-    icon: Brain,
-    title: "AI-Powered Scripts",
-    description: "Generate engaging scripts automatically with advanced AI technology"
+    title: "ai scripts",
+    description: "generate engaging scripts with advanced ai"
   },
   {
-    icon: Globe,
-    title: "Multilingual Support", 
-    description: "Create content in multiple languages to reach global audiences"
+    title: "instant creation", 
+    description: "create professional content in one click"
   },
   {
-    icon: Music,
-    title: "Music & Sound",
-    description: "Access thousands of royalty-free tracks and sound effects"
+    title: "viral optimization",
+    description: "built for maximum engagement and reach"
   },
   {
-    icon: ImageIcon,
-    title: "Smart Image Selection",
-    description: "AI selects the perfect visuals to match your content"
+    title: "smart visuals",
+    description: "ai selects perfect images for your content"
   },
   {
-    icon: Zap,
-    title: "One-Click Generation",
-    description: "Create professional videos instantly with just one click"
+    title: "trending hashtags",
+    description: "get the latest hashtags for your niche"
   },
   {
-    icon: Target,
-    title: "Viral Optimization",
-    description: "Built-in optimization for maximum engagement and reach"
+    title: "multi-format",
+    description: "optimized for tiktok, youtube, instagram"
   }
 ];
 
 export default function Features() {
   return (
-    <div id="features" className="py-20 bg-white">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div id="features" className="py-20 bg-gray-50">
+      <div className="max-w-6xl mx-auto px-6">
         <div className="text-center mb-16">
-          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-            Everything you need to create viral content
+          <h2 className="text-4xl md:text-5xl font-light text-black mb-6">
+            everything you need
           </h2>
-          <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            Powered by cutting-edge AI technology to help you create content that performs
+          <p className="text-xl text-gray-600 font-light max-w-2xl mx-auto">
+            powered by cutting-edge ai to help you create content that performs
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {features.map((feature, index) => (
-            <div key={index} className="bg-gray-50 rounded-xl p-6 hover:bg-gray-100 transition-colors">
-              <div className="bg-indigo-100 rounded-lg w-12 h-12 flex items-center justify-center mb-4">
-                <feature.icon className="w-6 h-6 text-indigo-600" />
-              </div>
-              <h3 className="text-xl font-semibold text-gray-900 mb-2">
+            <div key={index} className="bg-white border border-gray-200 rounded-lg p-8 hover:border-gray-300 transition-all duration-200">
+              <h3 className="text-xl font-medium text-black mb-3">
                 {feature.title}
               </h3>
-              <p className="text-gray-600">
+              <p className="text-gray-600 font-light">
                 {feature.description}
               </p>
             </div>

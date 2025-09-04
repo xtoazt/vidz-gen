@@ -1,111 +1,110 @@
-import { DollarSign, Users, TrendingUp, Gift } from 'lucide-react';
+import Link from 'next/link';
+import { ArrowLeft } from 'lucide-react';
 
 export default function AffiliatePage() {
   return (
     <div className="min-h-screen bg-white">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-        <div className="text-center mb-16">
-          <h1 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
-            Join Our Affiliate Program
+      <div className="max-w-6xl mx-auto px-6 py-12">
+        <Link href="/" className="inline-flex items-center gap-2 text-gray-600 hover:text-black mb-8">
+          <ArrowLeft className="w-4 h-4" />
+          back
+        </Link>
+        
+        <div className="text-center mb-20">
+          <h1 className="text-4xl md:text-6xl font-light text-black mb-6">
+            affiliate program
           </h1>
-          <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            Earn money by referring creators to Vidalgo. Get paid for every successful referral.
+          <p className="text-xl text-gray-600 font-light max-w-2xl mx-auto">
+            earn money by referring creators to vidalgo
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
-          <div className="text-center p-8 bg-gradient-to-br from-green-50 to-emerald-50 rounded-2xl">
-            <div className="bg-green-100 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
-              <DollarSign className="w-8 h-8 text-green-600" />
-            </div>
-            <h3 className="text-2xl font-bold text-gray-900 mb-2">30% Commission</h3>
-            <p className="text-gray-600">Earn 30% recurring commission on all referred users</p>
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-20">
+          <div className="text-center p-8 border border-gray-200 rounded-lg">
+            <div className="text-3xl font-light text-black mb-2">30%</div>
+            <div className="text-lg font-medium text-black mb-2">commission</div>
+            <p className="text-gray-600 font-light">recurring commission on all referrals</p>
           </div>
 
-          <div className="text-center p-8 bg-gradient-to-br from-blue-50 to-indigo-50 rounded-2xl">
-            <div className="bg-blue-100 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
-              <Users className="w-8 h-8 text-blue-600" />
-            </div>
-            <h3 className="text-2xl font-bold text-gray-900 mb-2">Easy Sharing</h3>
-            <p className="text-gray-600">Custom referral links and marketing materials provided</p>
+          <div className="text-center p-8 border border-gray-200 rounded-lg">
+            <div className="text-3xl font-light text-black mb-2">∞</div>
+            <div className="text-lg font-medium text-black mb-2">tracking</div>
+            <p className="text-gray-600 font-light">real-time analytics and performance</p>
           </div>
 
-          <div className="text-center p-8 bg-gradient-to-br from-purple-50 to-pink-50 rounded-2xl">
-            <div className="bg-purple-100 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
-              <TrendingUp className="w-8 h-8 text-purple-600" />
-            </div>
-            <h3 className="text-2xl font-bold text-gray-900 mb-2">Track Performance</h3>
-            <p className="text-gray-600">Real-time analytics and performance tracking</p>
+          <div className="text-center p-8 border border-gray-200 rounded-lg">
+            <div className="text-3xl font-light text-black mb-2">24h</div>
+            <div className="text-lg font-medium text-black mb-2">approval</div>
+            <p className="text-gray-600 font-light">quick application review process</p>
           </div>
         </div>
 
-        <div className="bg-gradient-to-r from-indigo-500 to-purple-600 rounded-2xl p-8 text-white text-center mb-16">
-          <Gift className="w-16 h-16 mx-auto mb-4" />
-          <h2 className="text-3xl font-bold mb-4">Ready to Start Earning?</h2>
-          <p className="text-xl mb-6 opacity-90">
-            Join thousands of affiliates already earning with Vidalgo
+        <div className="bg-black rounded-lg p-12 text-center mb-20">
+          <h2 className="text-3xl font-light text-white mb-4">ready to start earning?</h2>
+          <p className="text-xl text-gray-300 font-light mb-8">
+            join creators already earning with vidalgo
           </p>
-          <button className="bg-white text-indigo-600 hover:bg-gray-100 px-8 py-3 rounded-lg font-semibold text-lg transition-colors">
-            Apply Now
+          <button className="bg-white text-black hover:bg-gray-100 px-8 py-3 rounded-md font-medium text-lg transition-all duration-200">
+            apply now
           </button>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-16">
           <div>
-            <h3 className="text-2xl font-bold text-gray-900 mb-6">How It Works</h3>
-            <div className="space-y-6">
-              <div className="flex items-start gap-4">
-                <div className="bg-indigo-100 rounded-full w-8 h-8 flex items-center justify-center flex-shrink-0 mt-1">
-                  <span className="text-indigo-600 font-semibold">1</span>
+            <h3 className="text-2xl font-light text-black mb-8">how it works</h3>
+            <div className="space-y-8">
+              <div className="flex items-start gap-6">
+                <div className="w-8 h-8 border border-gray-300 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                  <span className="text-black font-medium text-sm">1</span>
                 </div>
                 <div>
-                  <h4 className="font-semibold text-gray-900 mb-1">Apply & Get Approved</h4>
-                  <p className="text-gray-600">Submit your application and get approved within 24 hours</p>
+                  <h4 className="font-medium text-black mb-2">apply & get approved</h4>
+                  <p className="text-gray-600 font-light">submit application, get approved within 24 hours</p>
                 </div>
               </div>
-              <div className="flex items-start gap-4">
-                <div className="bg-indigo-100 rounded-full w-8 h-8 flex items-center justify-center flex-shrink-0 mt-1">
-                  <span className="text-indigo-600 font-semibold">2</span>
+              <div className="flex items-start gap-6">
+                <div className="w-8 h-8 border border-gray-300 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                  <span className="text-black font-medium text-sm">2</span>
                 </div>
                 <div>
-                  <h4 className="font-semibold text-gray-900 mb-1">Share Your Link</h4>
-                  <p className="text-gray-600">Use your unique referral link to promote Vidalgo</p>
+                  <h4 className="font-medium text-black mb-2">share your link</h4>
+                  <p className="text-gray-600 font-light">use your unique referral link to promote</p>
                 </div>
               </div>
-              <div className="flex items-start gap-4">
-                <div className="bg-indigo-100 rounded-full w-8 h-8 flex items-center justify-center flex-shrink-0 mt-1">
-                  <span className="text-indigo-600 font-semibold">3</span>
+              <div className="flex items-start gap-6">
+                <div className="w-8 h-8 border border-gray-300 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                  <span className="text-black font-medium text-sm">3</span>
                 </div>
                 <div>
-                  <h4 className="font-semibold text-gray-900 mb-1">Earn Commission</h4>
-                  <p className="text-gray-600">Get paid 30% for every user who signs up through your link</p>
+                  <h4 className="font-medium text-black mb-2">earn commission</h4>
+                  <p className="text-gray-600 font-light">get paid 30% for every signup</p>
                 </div>
               </div>
             </div>
           </div>
 
           <div>
-            <h3 className="text-2xl font-bold text-gray-900 mb-6">Why Promote Vidalgo?</h3>
+            <h3 className="text-2xl font-light text-black mb-8">why promote vidalgo</h3>
             <div className="space-y-4">
               <div className="flex items-center gap-3">
-                <div className="w-2 h-2 bg-indigo-600 rounded-full"></div>
-                <span className="text-gray-700">High conversion rates</span>
+                <div className="w-1 h-1 bg-black rounded-full"></div>
+                <span className="text-gray-700 font-light">high conversion rates</span>
               </div>
               <div className="flex items-center gap-3">
-                <div className="w-2 h-2 bg-indigo-600 rounded-full"></div>
-                <span className="text-gray-700">Growing market demand</span>
+                <div className="w-1 h-1 bg-black rounded-full"></div>
+                <span className="text-gray-700 font-light">growing market demand</span>
               </div>
               <div className="flex items-center gap-3">
-                <div className="w-2 h-2 bg-indigo-600 rounded-full"></div>
-                <span className="text-gray-700">Proven product-market fit</span>
+                <div className="w-1 h-1 bg-black rounded-full"></div>
+                <span className="text-gray-700 font-light">proven product-market fit</span>
               </div>
               <div className="flex items-center gap-3">
-                <div className="w-2 h-2 bg-indigo-600 rounded-full"></div>
-                <span className="text-gray-700">Regular product updates</span>
+                <div className="w-1 h-1 bg-black rounded-full"></div>
+                <span className="text-gray-700 font-light">regular product updates</span>
               </div>
               <div className="flex items-center gap-3">
-                <div className="w-2 h-2 bg-indigo-600 rounded-full"></div>
-                <span className="text-gray-700">Dedicated affiliate support</span>
+                <div className="w-1 h-1 bg-black rounded-full"></div>
+                <span className="text-gray-700 font-light">dedicated affiliate support</span>
               </div>
             </div>
           </div>

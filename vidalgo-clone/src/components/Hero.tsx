@@ -1,59 +1,55 @@
 import Link from 'next/link';
-import { Play, Zap, TrendingUp } from 'lucide-react';
 
 export default function Hero() {
   return (
-    <div className="relative bg-gradient-to-br from-indigo-50 to-purple-50 overflow-hidden">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+    <div className="bg-white">
+      <div className="max-w-6xl mx-auto px-6 py-20">
         <div className="text-center">
-          <h1 className="text-4xl md:text-6xl font-bold text-gray-900 mb-6">
-            Turn your ideas into
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-600 to-purple-600">
-              {" "}captivating videos
-            </span>
+          <h1 className="text-5xl md:text-7xl font-light text-black mb-8 leading-tight">
+            ai video scripts
+            <br />
+            <span className="text-gray-600">in seconds</span>
           </h1>
-          <p className="text-xl text-gray-600 mb-8 max-w-3xl mx-auto">
-            Create viral TikToks, YouTube Shorts, and Instagram Reels with AI. 
-            No technical skills required.
+          <p className="text-xl text-gray-600 mb-12 max-w-2xl mx-auto font-light">
+            Transform any idea into viral content for TikTok, YouTube Shorts, and Instagram Reels
           </p>
           
-          <div className="flex flex-col sm:flex-row gap-4 justify-center mb-12">
+          <div className="flex flex-col sm:flex-row gap-4 justify-center mb-20">
             <Link
               href="/generate"
-              className="bg-indigo-600 hover:bg-indigo-700 text-white px-8 py-4 rounded-lg font-semibold text-lg transition-colors inline-flex items-center justify-center gap-2"
+              className="bg-black hover:bg-gray-800 text-white px-8 py-4 rounded-md font-medium text-lg transition-all duration-200"
             >
-              <Play className="w-5 h-5" />
-              Start Creating
+              start generating
             </Link>
             <Link
               href="#features"
-              className="border border-indigo-600 text-indigo-600 hover:bg-indigo-50 px-8 py-4 rounded-lg font-semibold text-lg transition-colors"
+              className="border border-gray-300 hover:border-black text-black px-8 py-4 rounded-md font-medium text-lg transition-all duration-200"
             >
-              Learn More
+              see features
             </Link>
           </div>
 
-          <div className="flex flex-wrap justify-center gap-8 text-center mb-16">
-            <div className="flex items-center gap-2">
-              <Zap className="w-6 h-6 text-yellow-500" />
-              <span className="text-lg font-semibold text-gray-700">-99% Time Saved on Editing</span>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-center mb-16">
+            <div>
+              <div className="text-3xl font-light text-black mb-2">-99%</div>
+              <div className="text-gray-600 font-light">time saved</div>
             </div>
-            <div className="flex items-center gap-2">
-              <TrendingUp className="w-6 h-6 text-green-500" />
-              <span className="text-lg font-semibold text-gray-700">+40% Engagement</span>
+            <div>
+              <div className="text-3xl font-light text-black mb-2">+40%</div>
+              <div className="text-gray-600 font-light">engagement</div>
             </div>
-            <div className="flex items-center gap-2">
-              <TrendingUp className="w-6 h-6 text-purple-500" />
-              <span className="text-lg font-semibold text-gray-700">3x More Viral Content</span>
+            <div>
+              <div className="text-3xl font-light text-black mb-2">3x</div>
+              <div className="text-gray-600 font-light">more viral</div>
             </div>
           </div>
 
-          <div className="bg-white rounded-2xl shadow-xl p-8 max-w-4xl mx-auto">
-            <div className="aspect-video bg-gray-100 rounded-lg flex items-center justify-center mb-4">
-              <Play className="w-16 h-16 text-gray-400" />
+          <div className="border border-gray-200 rounded-lg p-12 max-w-4xl mx-auto">
+            <div className="aspect-video bg-gray-100 rounded-md flex items-center justify-center mb-6">
+              <div className="text-gray-400 font-light">video preview</div>
             </div>
-            <p className="text-gray-600">
-              Watch how creators are generating millions of views with AI-powered videos
+            <p className="text-gray-600 font-light">
+              see how creators generate millions of views with ai
             </p>
           </div>
         </div>
